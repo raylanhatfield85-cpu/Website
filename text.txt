@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raylan | Premium Roblox Scripts</title>
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --accent: #00d4ff;
+            --text: #e0e7ff;
+            --card: #161622;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e2937);
+            padding: 5rem 2rem 4rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+        }
+        h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            font-size: 1.35rem;
+            color: var(--accent);
+            opacity: 0.95;
+        }
+        nav {
+            background: rgba(15, 23, 42, 0.95);
+            padding: 1.2rem 2rem;
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(12px);
+            z-index: 100;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.15);
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        h2 {
+            font-size: 2.4rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: white;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            transition: all 0.4s ease;
+        }
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.08);
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2rem;
+        }
+        .product {
+            background: var(--card);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .product:hover {
+            border-color: var(--accent);
+            transform: scale(1.03);
+        }
+        .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin: 1rem 0;
+        }
+        button {
+            background: linear-gradient(90deg, #00d4ff, #0099cc);
+            color: #0a0a0f;
+            border: none;
+            padding: 14px 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 1rem;
+            transition: all 0.3s;
+        }
+        button:hover {
+            background: linear-gradient(90deg, #00ffcc, #00b3ff);
+            transform: translateY(-2px);
+        }
+        .discord {
+            background: #5865F2;
+            color: white;
+            text-align: center;
+            padding: 3.5rem 2rem;
+            border-radius: 20px;
+            margin: 3rem auto;
+            max-width: 800px;
+        }
+        .warning {
+            background: rgba(234, 88, 12, 0.15);
+            border: 1px solid rgba(234, 88, 12, 0.4);
+            color: #f4a261;
+            padding: 1.2rem;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            margin: 2.5rem 0;
+        }
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: #0a0a0f;
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Raylan</h1>
+        <p class="subtitle">Premium Roblox Scripts &amp; Exploits</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#scripts">My Scripts</a></li>
+            <li><a href="#discord">Discord</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <section id="scripts">
+        <h2>My Premium Scripts</h2>
+        <div class="product-grid">
+            
+            <div class="product card">
+                <h3>Raylan’s Flash TP</h3>
+                <p>Lightning-fast teleportation system with smooth animations, safe detection bypass, and precise positioning. Ideal for quick movement and item stealing in Steal a Brainrot.</p>
+                <div class="price">$5.00</div>
+                <button onclick="alert('Contact me on Discord to purchase Raylan’s Flash TP')">Purchase Script</button>
+            </div>
+
+            <div class="product card">
+                <h3>Raylan’s Anti Lag</h3>
+                <p>Advanced optimization script that significantly reduces lag, stabilizes FPS, and improves performance even in crowded servers. Clean and lightweight.</p>
+                <div class="price">$1.00</div>
+                <button onclick="alert('Contact me on Discord to purchase Raylan’s Anti Lag')">Purchase Script</button>
+            </div>
+
+            <div class="product card">
+                <h3>Raylan’s Duel Hub</h3>
+                <p>All-in-one combat and duel solution featuring auto-parry, aim assist, combo system, and advanced movement options. Designed for competitive play.</p>
+                <div class="price">$10.00</div>
+                <button onclick="alert('Contact me on Discord to purchase Raylan’s Duel Hub')">Purchase Script</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="discord">
+        <div class="discord card">
+            <h2 style="margin-bottom: 1rem;">Join the Official Discord</h2>
+            <p style="font-size: 1.25rem; margin-bottom: 2rem;">
+                Get script updates, support, tutorials, and early access to new releases. 
+                Purchase scripts and receive instant delivery + lifetime updates.
+            </p>
+            <a href="https://discord.gg/qHy42n3As" target="_blank" style="text-decoration: none;">
+                <button style="background: white; color: #5865F2; font-size: 1.3rem; padding: 16px 40px; width: auto; display: inline-block;">
+                    Join Discord Server
+                </button>
+            </a>
+            <p style="margin-top: 1.5rem; opacity: 0.9;">https://discord.gg/qHy42n3As</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Raylan Scripts</h2>
+        <div class="card">
+            <p>
+                I develop high-quality, performance-focused Roblox scripts with clean code and regular updates. 
+                My scripts are designed to be reliable, stable, and effective in <strong>Steal a Brainrot</strong> and similar games.
+            </p>
+            <p style="margin-top: 1.5rem;">
+                All purchases are handled through my Discord server. Once you buy a script, you will receive lifetime updates and direct support.
+            </p>
+        </div>
+        
+        <div class="warning">
+            ⚠️ These scripts are intended for educational and entertainment purposes on alternate accounts only. 
+            Use of exploits may violate Roblox Terms of Service and can result in account bans. 
+            Purchase and use at your own risk.
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Raylan Scripts • Premium Roblox Exploits &amp; Tools</p>
+        <p>
+            Official Discord: <a href="https://discord.gg/qHy42n3As" target="_blank" style="color: var(--accent);">https://discord.gg/qHy42n3As</a>
+        </p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        console.log("%c✅ Raylan Scripts Professional Site Loaded", "color: #00d4ff; font-size: 14px;");
+    </script>
+</body>
+</html>
